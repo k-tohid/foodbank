@@ -1,4 +1,5 @@
 # FoodBank
-A website that tries to help people, by organizing food donations.
+A web api that tries to help people, by organizing food donations.
 
-## How to run: dotnet run --project foodbank
+## How to run: 
+dotnet run --project FoodBank
